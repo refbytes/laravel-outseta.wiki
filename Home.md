@@ -16,4 +16,4 @@ Installing this package allows you to integrate Outseta subscriptions with Larav
 
 ## What this Package Doesn't Do
 
-This package does not replace the awesome functionality in the Outseta admin or the Auth Embeds.
+This package does not replace the awesome functionality in the Outseta Admin or the Auth Embeds.
