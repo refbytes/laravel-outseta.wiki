@@ -1,9 +1,9 @@
 # Outseta for Laravel
 
-Integrate [Outseta](http://www.outseta.com/?via=refbytes) with your Laravel Application
+Integrate [Outseta](http://www.outseta.com/?via=laravel) with your Laravel Application
 
 > [!NOTE]
-> If you don't already have an account, you can register for a an [Outseta account](http://www.outseta.com/?via=refbytes). This is an affiliate link that helps me keep the lights on.
+> If you don't already have an account, you can register for a an [Outseta account](http://www.outseta.com/?via=laravel). This is an affiliate link that helps me keep the lights on.
 
 ## What this Package Does
 
