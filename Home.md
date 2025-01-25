@@ -1,6 +1,6 @@
 # What is Outseta?
 
-Outseta allows you to manage your business from behind a single login instead of relying on handful of loosely integrated and fractionally used software tools.
+[Outseta](http://www.outseta.com/?via=laravel) allows you to manage your business from behind a single login instead of relying on handful of loosely integrated and fractionally used software tools.
 
 # Outseta for Laravel
 
